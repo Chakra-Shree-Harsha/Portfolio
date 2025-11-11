@@ -1,21 +1,47 @@
-# Chakra Shree Harsha Aravilli Venkata  
+# CHAKRA SHREE HARSHA ARAVILLI VENKATA  
 
-## 🔹 About Me  
-I am a **Master's student** in **Scientific Instrumentation** at **Ernst-Abbe-Hochschule Jena**, with a background in **Electronics and Communication Engineering**. I have experience in **systems engineering,software development, and data analysis**. I am proficient in **Java (Spring Boot), MATLAB, AutoCAD, Agile methodologies, and RESTful API development**. I am seeking opportunities to apply my technical expertise in a **dynamic environment**  
+## About Me  
+Enthusiastic and detail-oriented engineer with a strong interest in pursuing a career in the electronics and semiconductor industry. Currently pursuing a **Master’s in Scientific Instrumentation** with a focus on **Electronics, Sensors, and Optoelectronic Devices**. Skilled in circuit design, simulation, and data analysis using MATLAB, Python, and Ansys Workbench. Passionate about developing innovative electronic systems and technologies that enhance reliability, efficiency, and performance.  
 
-🚀 **Technical Skills:**  
-- **Software Development:** Java (Spring Boot), MATLAB, Python  
-- **Software Tools:** Jenkins, Maven, Git, ServiceNow, Jira, VSCode, Eclipse IDC 
-- **Hardware & Simulation:** Ansys Workbench, AutoCAD  
-- **Methodologies:** Agile, SDLC, CI/CD  
+## Technical Skills  
 
-💼 **Work Experience:**  
-- **Infosys (Systems Engineer)** – Developed Java applications & managed SDLC.  
-- **Wells Fargo - Client (Engineering Associate)** – Refactored Java legacy code, improved data quality checks.  
+### Electronics & Embedded Systems  
+- VLSI Design, Microcontrollers & Microprocessors, Circuit Design  
+- Embedded Systems, Sensor Integration, FPGA Basics  
+
+### Optical & Mechanical Tools  
+- Optical Instrumentation, CAD Design (AutoCAD), Finite Element Analysis (Ansys Workbench)  
+- Microfabrication, Surveying Instruments, Mechanical Assembly Design  
+
+### Programming & Analysis  
+- MATLAB, Verilog, Python (Basic Embedded Applications)  
+- Signal Processing, Data Acquisition, System Modelling  
+
+### Other Tools & Practices  
+- Jira, GitHub, Confluence, VS Code, IntelliJ IDEA  
+- Agile Methodology, Six Sigma, Test-Driven Development (basic exposure)
 
 ---
 
-## 📂 Projects  
+## Work Experience  
+
+###  Systems Engineer – Infosys Limited  
+**Hyderabad, India |  Nov 2021 – Sep 2023**  
+- Participated in monitoring system performance and preparing engineering documentation.  
+- Optimized legacy systems by enhancing workflows for signal validation and data accuracy.  
+- Coordinated system releases and documented processes within an Agile environment.  
+**Tools:** Java (Spring Boot), RESTful APIs, GitHub, Jira, Confluence, ServiceNow  
+
+###  Engineering Intern – AMZ Automotive  
+**Hyderabad, India |  Jul 2020 – Oct 2020**  
+- Developed a prototype for obstacle detection using IR sensors and embedded systems.  
+- Programmed sensor behavior and interfaced it with a Raspberry Pi for response control.  
+**Tools:** Raspberry Pi, Python, IR Sensor  
+
+
+---
+
+## Projects  
 
 ### 🔹 [Analysis of Lens Characteristics using a Pulfrich Refractometer](lens-analysis/README.md)  
 - Conducted **precision optical measurements** to analyze **lens characteristics**.  
@@ -52,26 +78,15 @@ I am a **Master's student** in **Scientific Instrumentation** at **Ernst-Abbe-Ho
 ### 🔹 [Mirror Adjustment Device using AutoCAD](mirror-adjustment-device/README.md)  
 - Designed a **precision mirror adjustment system** using **AutoCAD**.  
 - **Tools Used:** CAD Design, Optical Instrumentation.  
-- 📂 [View Project Folder](mirror-adjustment-device/)
+- 📂 [View Project Folder](mirror-adjustment-device/) 
 
 ---
 
-## 🚀 Work Experience  
-
-### 🔹 **Systems Engineer** | Infosys, Hyderabad (Nov 2021 – Sept 2023)  
-- Developed **Java-based backend applications** & optimized system performance.  
-- Worked with **CI/CD tools (Jenkins, Maven, Git)** for software deployment.  
-
-### 🔹 **Engineering Associate** | Wells Fargo - Client (Mar 2022 – Mar 2023)  
-- Refactored **Java legacy code**, improved **data quality checks**, and participated in Agile sprints.  
-
----
-
-## 📜 Certificates and Achievements
+## Certificates and Achievements
 
 I have gathered a range of certificates and accomplishments throughout my academic and professional journey. Below is a link to my **Certificates and Achievements** repository, where you can view and download various certificates that I have earned.
 
-### 🔹 [View My Certificates and Achievements](https://github.com/Chakra-Shree-Harsha/certificates-achievements)
+### [View My Certificates and Achievements](https://github.com/Chakra-Shree-Harsha/certificates-achievements)
 
 This repository includes:
 - **Certificates** from online courses, workshops, and seminars.
@@ -82,9 +97,9 @@ Feel free to explore the repository for detailed information on each certificate
 
 ---
 
-## 🔗 Contact  
-📧 Email: Chakrashreeharsha.v@gmail.com  
-🔗 LinkedIn: www.linkedin.com/in/chakra-shree-harsha 
-🔗 GitHub: https://github.com/Chakra-Shree-Harsha/
+## Contact  
+Email: Chakrashreeharsha.v@gmail.com  
+-🔗 LinkedIn: www.linkedin.com/in/chakra-shree-harsha 
+-🔗 GitHub: https://github.com/Chakra-Shree-Harsha/
 
 ---
