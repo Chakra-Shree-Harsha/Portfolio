@@ -1,35 +1,37 @@
-# **Etching Lithography on Glass Wafer**
+# Photolithography on Glass
 
-## **📌 Project Overview**
-This project explores the **etching lithography** process applied to a **glass wafer** for **pattern transfer** in microfabrication. The experiment utilizes **optical lithography** to imprint a pattern onto the glass surface, simulating a step in the **Integrated Circuit (IC) fabrication process**. The process includes the **application of photoresist**, exposure to **UV light**, and the **subsequent etching** of patterns onto the wafer.
+Lab project for the Micro and Nano Technology course at Ernst-Abbe-Hochschule Jena, done in a team of 4.
 
-## **🎯 Objectives**
-The key tasks in this study include:
+## Overview
 
-✅ **Photoresist Application and Spin Coating**  
-- Coating the glass wafer with **photoresist** using the **spin coating machine** for uniform application.  
+We transferred a pattern from a photomask into photoresist on a 25 × 25 mm glass substrate. The project ended after development of the resist. Etching would be the next step and was not part of this work.
 
-✅ **Pattern Transfer**  
-- Exposing the wafer to **UV light** through a **photomask** to transfer the desired pattern to the wafer surface.  
+## Equipment
 
-✅ **Examine and Analyze Results**  
-- Observing the **uneven development** of the wafer's surface and investigating possible reasons for imperfections.  
-- Analyzing the potential **causes of uneven printing**, including issues with **spin coating**, **temperature control**, and **UV exposure time**.
+- Spin coater
+- Positiv 20 photoresist
+- Hot plate
+- Photomask and UV LED exposure unit
+- Sodium metasilicate developer
+- Optical microscope
 
-## **🛠 Tools & Equipment Used**
-- **Spin Coating Machine** – For uniform **photoresist application**  
-- **UV Exposure System** – For transferring patterns to the photoresist layer  
-- **Photomask** – For the **pattern design** transferred onto the wafer  
-- **Thermocouple** – For monitoring and controlling **temperature** during processing  
-- **Glass Wafer** – Substrate for patterning  
+## Process
 
-## **📄 Project Report**
-The detailed analysis, experimental procedure, and results are documented in the report:
+1. Heated the substrate and treated it with HMDS vapour so that the resist sticks better.
+2. Applied the photoresist by spin coating.
+3. Baked the coated substrate under yellow light.
+4. Exposed the resist to UV light through the photomask, starting with 15 seconds.
+5. Developed the pattern in sodium metasilicate solution and checked it under the microscope.
 
-📑 **[Etching Lithography Method Report](./Etching_Lithography_Method_Report.pdf)**  
+## Results
 
-## **📊 Conclusion**
-- The **etching lithography process** was successfully carried out on a glass wafer.  
-- The **uneven development** observed was likely caused by several factors, including **spin coating errors**, **temperature fluctuations**, and **inadequate UV exposure time**.  
-- Further refinements to the process are recommended, such as improving **spin coating uniformity**, **UV exposure duration**, and ensuring a more controlled environment to prevent **moisture or light exposure** from interfering with the development process.
+The pattern was visible on the glass, but some areas developed unevenly. We found these possible causes:
 
+- The sample was dropped during spin coating, which may have removed some of the resist.
+- The temperature may not have been stable during baking.
+- The UV exposure was probably too short.
+- Room light and moisture may have affected the resist.
+
+## Report
+
+[Lithography Report (PDF)](./Etching_Lithography_Method_Report.pdf)
