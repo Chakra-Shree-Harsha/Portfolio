@@ -1,32 +1,44 @@
-# **Deposition of Thin Films using DC Sputtering**
+# Copper Thin Films by DC Sputtering
 
-## **📌 Project Overview**
-This project investigates the **Direct Current (DC) sputtering** method for **depositing thin metal layers**. The study explores the impact of various process parameters, such as **power, pressure, and temperature**, on the **quality, thickness, texture, and electrical properties** of the metal films. Metals such as **copper, aluminum, and titanium** were used for deposition.
+Lab project for the Micro and Nano Technology course at Ernst-Abbe-Hochschule Jena, done in a team of 4.
 
-## **🎯 Objectives**
-The key tasks in this study include:
+## Overview
 
-✅ **Optimizing Sputtering Parameters**  
-- Adjusting **power, pressure, and temperature** to achieve smooth, high-quality metal films.  
+We deposited thin copper films on glass by DC sputtering in argon plasma. We then measured the film height and the electrical resistance of the samples.
 
-✅ **Characterizing the Thin Films**  
-- Using **Scanning Electron Microscopy (SEM)**, **Atomic Force Microscopy (AFM)**, and **X-ray Diffraction (XRD)** to analyze the **surface morphology, roughness**, and **crystallinity** of the deposited films.  
+## Equipment
 
-✅ **Analyzing the Electrical Properties**  
-- Evaluating the **conductivity** and **adhesion** of the thin metal layers to determine their suitability for various **technological applications**.
+- Leybold UNIVEX 300 vacuum system with a rotary pump and a turbomolecular pump
+- Copper target, 50 mm in diameter
+- Argon as the process gas
+- Stylus profiler for the film height
+- Multimeter for the resistance
 
-## **🛠 Tools & Equipment Used**
-- **DC Sputtering System** – For metal deposition on substrates  
-- **Scanning Electron Microscopy (SEM)** – To study **surface morphology**  
-- **Atomic Force Microscopy (AFM)** – To measure **surface roughness**  
-- **X-ray Diffraction (XRD)** – For **crystallographic analysis** of the deposited films  
+## Process
 
-## **📄 Project Report**
-The detailed analysis, experimental procedure, and results are documented in the report:
+1. Placed the glass substrate in the sample holder and closed the chamber.
+2. Pumped down the chamber and let in argon.
+3. Ignited the plasma and adjusted voltage and pressure until the discharge was stable. Deposition started at about 4.8 × 10⁻³ mbar.
+4. Opened the shutter and deposited copper for 1, 2, 3, 5 and 10 minutes, at about 350 W and 0.9 A.
 
-📑 **[DC Sputtering Experiment Report](./DC_Sputtering_Report.pdf)**  
+## Results
 
-## **📊 Conclusion**
-- **DC sputtering** was found to be an efficient method for producing thin metallic layers with high quality.  
-- Process parameters, such as **power, pressure, and temperature**, significantly affected the **adhesion, texture**, and **electrical properties** of the films.  
-- The **thin films** produced can be used in various **technological applications** where precise material properties are required, such as in electronics and material science.
+| Deposition time | Film height |
+|---|---|
+| 1 and 2 min | 143 nm |
+| 3 min | 193 nm |
+| 5 min | 207 nm |
+| 10 min | 85 nm (machine failure during the run) |
+
+| Sample | Resistance | Conductance |
+|---|---|---|
+| A and B | 4.5 Ω | 0.22 S |
+| C | 1.8 Ω | 0.55 S |
+| D | 4.6 Ω | 0.21 S |
+| E | 5.3 Ω | 0.18 S |
+
+The film height increased with deposition time up to 5 minutes. The 10 minute sample cannot be compared with the others because the machine failed. The resistance values did not follow a clear trend.
+
+## Report
+
+[DC Sputtering Report (PDF)](./DC_Sputtering_Report.pdf)
